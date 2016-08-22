@@ -4,4 +4,6 @@ Internal PredictionIO server is on the server 192.168.50.118, which is the VM ma
 2. SSH to the server with root credential.
 3. Navigate to `/var/PredictionIO.src`
 4. Execute command `find . -type f -exec dos2unix {} \;` 
-
+5. Execute command `bash make-distribution.sh`
+6. Copy evernt files under folder `/var/PredictionIO.src/dist` exclude `conf` folder to folder `/var/PredictionIO`
+7. Navigate to `/var/PredictionIO`
