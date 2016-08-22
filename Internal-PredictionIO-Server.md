@@ -1,0 +1,1 @@
+Inter PredictionIO server is on the server 192.168.50.118, which is the VM machine on server 192.168.50.116 
