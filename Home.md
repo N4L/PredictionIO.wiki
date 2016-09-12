@@ -8,6 +8,17 @@ In Pond environment, we use PostgreSql as events storage, because HBase doesn't 
 
 A PreictionIO server is typically running on Linux server. For office local development environment, we need to manually deploy the server onto the server 192.168.50.118. Please follow the steps below.
 
-1. 
+**Install PostgreSQL**
+
+**Install Other HBase, ElasticSerach and Spark**
+
+**Build PredictionIO Assembly Jar from Pond Repository**
+1. Connect to 192.168.50.118 winscp
+2. Copy all the files under repository `PredictionIO` to folder `/var/PredictionIO.src/` on the remote server.
+3. SSH into 192.168.50.118
+4. Navigate to `/var/PredictionIO.src/`
+5. Execute `bash make-distribution.sh`
+6. Make 
+
 
 AWS environment deployment is done by TeamCity and Chef Recipe. The cookbook is located at `Deployment/chef-repo/cookbooks/app_n4l_portal_recommendation`. 
