@@ -11,6 +11,7 @@ A PreictionIO server is typically running on Linux server. For office local deve
 **Install PostgreSQL**
 
 **Install Other HBase, ElasticSerach and Spark**
+
 1. SSH into 192.168.50.118
 2. Execute `bash -c "$(curl -s https://raw.githubusercontent.com/actionml/PredictionIO/develop/bin/install.sh)"`
 
