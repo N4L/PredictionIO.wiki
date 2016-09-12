@@ -4,4 +4,10 @@ PredictionIO is a platform to provide machine learning as service. It contains s
 
 ![PredictionIO Architect](http://predictionio.incubator.apache.org/images/0.8-engine-data-pipeline-49b451b4.png)
 
-In Pond environment, we use PostgreSql as events storage, because HBase doesn't support the request `get the latest record for a kind for events `
+In Pond environment, we use PostgreSql as events storage, because HBase doesn't support the request `get the latest record for a kind of events`. This request is very useful for ETL jobs.
+
+A PreictionIO server is typically running on Linux server. For office local development environment, we need to manually deploy the server onto the server 192.168.50.118. Please follow the steps below.
+
+1. 
+
+AWS environment deployment is done by TeamCity and Chef Recipe. The cookbook is located at `Deployment/chef-repo/cookbooks/app_n4l_portal_recommendation`. 
