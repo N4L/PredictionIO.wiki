@@ -49,7 +49,19 @@ A PreictionIO server is typically running on Linux server. For office local deve
 
 
 **Setup PredictionIO Server (Only run once)**
+
 1. Execute `pio app new pond`
 2. Copy the `Access Key` and save it to a safe place. This access key will be used for accessing the data of the application.
 
-AWS environment deployment is done by TeamCity and Chef Recipe. The cookbook is located at `Deployment/chef-repo/cookbooks/app_n4l_portal_recommendation`. 
+
+**PredictionIO Useful Commands**
+
+* `pio-start-all` start all the services.
+* `pio-stop-all` stop all the services.
+* `pio status` check the status of the underlying services.
+
+
+**AWS Environment**
+
+* The TeamCity build for the PredictionIO server is under `Recommendation`.
+* The cookbook is located at `Deployment/chef-repo/cookbooks/app_n4l_portal_recommendation`. 
