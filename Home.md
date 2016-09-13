@@ -48,4 +48,8 @@ A PreictionIO server is typically running on Linux server. For office local deve
 12. Set `PIO_STORAGE_SOURCES_ELASTICSEARCH_HOME` to `/var/PredictionIO/vendors/elasticsearch-1.7.3`
 
 
+**Setup PredictionIO Server (Only run once)**
+1. Execute `pio app new pond`
+2. Copy the `Access Key` and save it to a safe place. This access key will be used for accessing the data of the application.
+
 AWS environment deployment is done by TeamCity and Chef Recipe. The cookbook is located at `Deployment/chef-repo/cookbooks/app_n4l_portal_recommendation`. 
