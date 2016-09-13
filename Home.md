@@ -1,6 +1,7 @@
 Detailed documentation can be found http://predictionio.incubator.apache.org/index.html
 
 Community Git: https://github.com/actionml
+
 Community Group: https://groups.google.com/forum/#!forum/actionml-user
 
 PredictionIO is a platform to provide machine learning as service. It contains several components such as `Event Store`, `Training Platform`, `Model Storage` and `Prediction Platform`.
