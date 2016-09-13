@@ -12,7 +12,7 @@ In Pond environment, we use PostgreSql as events storage, because HBase doesn't 
 
 A PreictionIO server is typically running on Linux server. For office local development environment, we need to manually deploy the server onto the server 192.168.50.118. Please follow the steps below.
 
-**Install Other HBase, ElasticSerach and Spark**
+**Install HBase, ElasticSerach and Spark**
 
 1. SSH into 192.168.50.118
 2. Execute `bash -c "$(curl -s https://raw.githubusercontent.com/actionml/PredictionIO/develop/bin/install.sh)"`
