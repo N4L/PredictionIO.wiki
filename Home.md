@@ -17,6 +17,7 @@ A PreictionIO server is typically running on Linux server. For office local deve
 
 
 **Build PredictionIO Assembly Jar from Pond Repository**
+
 1. Connect to 192.168.50.118 winscp
 2. Copy all the files under repository `PredictionIO` to folder `/var/PredictionIO.src/` on the remote server.
 3. SSH into 192.168.50.118
