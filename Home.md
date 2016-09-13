@@ -9,6 +9,7 @@ In Pond environment, we use PostgreSql as events storage, because HBase doesn't 
 A PreictionIO server is typically running on Linux server. For office local development environment, we need to manually deploy the server onto the server 192.168.50.118. Please follow the steps below.
 
 **Install PostgreSQL**
+Please follow the instruction https://wiki.postgresql.org/wiki/YUM_Installation
 
 **Install Other HBase, ElasticSerach and Spark**
 
